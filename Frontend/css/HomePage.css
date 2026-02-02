@@ -1,0 +1,158 @@
+﻿#titleInput,
+#authorInput,
+#descriptionInput {
+    margin: 10px 0;
+    padding: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.card-body .card-text {
+    margin-bottom: 5px; /* Smaller margin between parameters */
+}
+
+.search-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+    .search-container input {
+        flex: 1;
+    }
+
+    .search-container button {
+        padding: 10px 20px;
+    }
+
+#resetButton {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+    #resetButton:hover {
+        background-color: #721c24;
+        color: #f8d7da;
+    }
+
+/* Rating stars */
+.rating {
+    display: flex;
+    margin: 0.5rem 0;
+    cursor: pointer;
+}
+
+    .rating .star {
+        font-size: 1.5rem; /* גודל הכוכבים */
+        color: #ddd; /* צבע הכוכבים ברגיל */
+        transition: color 0.3s ease; /* מעבר צבע חלק */
+    }
+
+        .rating .star.hovered,
+        .rating .star.selected {
+            color: #f5c518; /* צבע הכוכבים בעת ריחוף או בחירה */
+        }
+
+.rating {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    color: #d3d3d3; /* Light gray color for inactive stars */
+}
+
+    .rating .star {
+        cursor: pointer;
+    }
+
+        .rating .star.selected {
+            color: #f39c12; /* Gold color for selected stars */
+        }
+
+        .rating .star:hover,
+        .rating .star.selected {
+            color: #f39c12; /* Gold color on hover for consistency */
+        }
+.rating {
+    display: flex;
+    justify-content: center; /* מרכז את הכוכבים במרכז הכרטיסייה */
+    align-items: center; /* מוודא שהכוכבים יהיו מיושרים במרכז האנכי */
+    font-size: 1.5rem;
+    color: #d3d3d3; /* צבע אפור לכוכבים הלא נבחרים */
+    gap: 5px; /* המרחק בין הכוכבים */
+}
+
+    .rating .star {
+        cursor: pointer;
+        color: #d3d3d3; /* צבע אפור לכוכבים הלא נבחרים */
+    }
+
+        .rating .star.selected {
+            color: #f39c12; /* צבע זהב לכוכבים הנבחרים */
+        }
+
+    .rating .star {
+        cursor: pointer;
+        font-size: 24px;
+        color: #FFD700; /* Gold color for stars */
+        margin-right: 5px; /* Space between stars */
+        z-index: 10;
+        position: relative;
+    }
+
+        .rating .star:hover,
+        .rating .star.hovered,
+        .rating .star.selected {
+            color: #FFAA00; /* צבע לכוכבים שנבחרו */
+        }
+
+
+
+#topRatedBooksContainer .card {
+    width: 80%; /* הקטן את רוחב הכרטיסיות */
+    margin: 10px auto; /* מרווח בין הכרטיסיות */
+    overflow: hidden; /* ודא ששום אלמנט לא יצא מגבולות הכרטיסייה */
+}
+
+    #topRatedBooksContainer .card img {
+        width: 100%; /* ודא שהתמונה ממלאת את רוחב הכרטיס */
+        height: auto; /* שמור על יחס התמונה */
+        max-height: 200px; /* קבע גובה מרבי לתמונה */
+        object-fit: contain; /* תמלא את הכרטיסייה תוך שמירה על יחס הגובה-רוחב */
+        display: block;
+    }
+
+#topRatedBooksContainer .card-body {
+    padding: 10px; /* הפחת את הרווח בתוך גוף הכרטיסייה */
+    flex-grow: 1;
+}
+.top-rated-books h2 {
+    text-align:center;
+    color:darkblue;
+}
+.searchForBooks {
+    text-align: center;
+    color: darkblue;
+}
+.backgroundIMG img {
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (min-width: 1200px) {
+    .backgroundIMG img {
+        max-width: 40%; /* הגדרת רוחב מקסימלי קטן יותר במסכים גדולים */
+    }
+}
+.backgroundIMG h1 {
+    text-align: center;
+    color: darkblue;
+}

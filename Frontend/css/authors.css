@@ -1,0 +1,86 @@
+﻿/* Header Styling */
+#header {
+    background-color: #343a40; /* Dark gray background */
+    padding: 10px; /* Add some padding to the header */
+    margin-bottom: 20px; /* Space below the header */
+}
+
+    /* Style the navigation list */
+    #header ul {
+        display: flex;
+        justify-content: flex-end; /* Align buttons to the right */
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+        /* Style each list item */
+        #header ul li {
+            margin-left: 10px; /* Space between buttons */
+        }
+
+    /* Style for the buttons */
+    #header button {
+        color: #ffffff; /* White text color */
+        background-color: #495057; /* Medium gray button background */
+        border: 1px solid #6c757d; /* Border to give definition */
+        padding: 8px 16px; /* Add padding inside buttons */
+        border-radius: 5px; /* Rounded corners for buttons */
+        font-size: 16px; /* Font size for buttons */
+        transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for hover effect */
+    }
+
+        /* Hover effect for the buttons */
+        #header button:hover {
+            background-color: #6c757d; /* Lighter gray on hover */
+            color: #ffffff; /* Ensure the text remains white */
+        }
+
+/* Navbar toggle (hamburger) styling */
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.1); /* Light border for the toggle button */
+}
+
+/* Navbar toggler icon color */
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255, 255, 255, 0.5%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* General card styling */
+.card {
+    border: 1px solid #ddd; /* Light gray border */
+    transition: transform 0.3s ease-in-out; /* Smooth scaling effect on hover */
+}
+
+    /* Scaling effect on hover */
+    .card:hover {
+        transform: scale(1.05); /* Slightly enlarge the card */
+    }
+
+/* Styling for the primary button */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+    /* Styling for the primary button on hover */
+    .btn-primary:hover {
+        background-color: #0056b3;
+        border-color: #004085;
+    }
+
+/* Custom styles for the book image */
+.card-img-top {
+    height: 200px; /* Set a fixed height for the book images */
+    object-fit: cover; /* Ensure the image covers the area without distortion */
+}
+
+/* Container margin for authors and books */
+#authorsContainer, #booksContainer {
+    margin-top: 20px;
+}
+
+/* Go back button styling */
+#backToAuthors {
+    margin-bottom: 20px;
+}

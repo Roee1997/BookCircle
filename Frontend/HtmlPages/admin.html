@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/admin.css">
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="../css/design-system.css">
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="../Scripts/ajaxCalls.js"></script>
+    <script src="../Scripts/header.js"></script>
+    <script src="../Scripts/admin.js"></script>
+    <!-- DataTables 1.13.7 (latest stable 1.x) -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css">
+    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+    <!-- DataTables Responsive Extension -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.dataTables.min.css">
+    <script src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
+    <!-- SweetAlert -->
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body class="ds">
+    <div class="container ds-container">
+        <div id="header" class="mt-4">
+            <!-- Icon on the left -->
+            <div class="header-left">
+                <img src="../images/bookIcon.png" alt="Logo Icon" style="width: 40px; height: 40px;">
+            </div>
+
+            <!-- Buttons centered (removed header-right wrapper) -->
+            <ul>
+                <li><button class="btn btn-link"><a href="homePage.html" style="color: inherit; text-decoration: none;">Home</a></button></li>
+                <li><button class="btn btn-link"><a href="myLibrary.html" style="color: inherit; text-decoration: none;">My Library</a></button></li>
+                <li><button id="adminBTN" class="btn btn-link">Admin Page</button></li>
+            </ul>
+        </div>
+
+        <button id="showOrHide" class="adminBTN ds-btn ds-btn-primary" value="show books data">Show Books Data</button>
+        <button id="insertNewBokBTN" class="adminBTN ds-btn ds-btn-primary">Insert New Book</button>
+
+        <div class="dataTableBooks" role="region" aria-label="Books Data Table">
+            <form id="dataTableForm">
+                <table id="booksDataTable" class="display nowrap ds-table" role="table" aria-label="Books management table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Actions</th>
+                            <th scope="col">Title</th>
+                            <th scope="col">ID</th>
+                            <th scope="col">Authors</th>
+                            <th scope="col">Pages</th>
+                            <th scope="col">Price</th>
+                            <th scope="col">E-book</th>
+                            <th scope="col">Active</th>
+                        </tr>
+                    </thead>
+                </table>
+            </form>
+        </div>
+        <div class="info-container">
+            <div id="booksInLibraryContainer" role="region" aria-label="Books in Library Statistics">
+                <div id="numberOfBooksInPrivateLibrary"></div>
+            </div>
+            <div id="usersContainer" role="region" aria-label="Users List">
+                <!-- Here will be the users table -->
+            </div>
+        </div>
+        <div id="authorAppearanceCountContainer" role="region" aria-label="Author Appearance Count">
+            <div id="authorAppearanceCount"></div>
+        </div>
+    </div>
+</body>
+</html>

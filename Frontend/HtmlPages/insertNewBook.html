@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Insert Book</title>
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+    <script src="../Scripts/ajaxCalls.js"></script>
+    <script src="../Scripts/insertNewBook.js"></script>
+    <link rel="stylesheet" href="../css/insertNewBook.css">
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="../css/design-system.css">
+</head>
+<body class="ds">
+    <form id="insertBookForm">
+        <table>
+            <tbody>
+                <tr>
+                    <td><label for="titleTB">Title<span class="redStar">*</span></label></td>
+                    <td><input type="text" id="titleTB" placeholder="title" required></td>
+                </tr>
+                <tr>
+                    <td><label for="publisher">publisher<span class="redStar">*</span></label></td>
+                    <td><input type="text" id="publisherTB" name="publisher" required></td>
+                </tr>
+                <tr>
+                    <td><label for="authorsTB">Authors<span class="redStar">*</span></label></td>
+                    <td><input type="text" id="authorsTB" name="Author" required></td>
+                </tr>
+                <tr>
+                    <td><label for="authorsGenderTB">Author Gender<span class="redStar">*</span></label></td>
+                    <td>
+                        <select id="authorsGenderTB" name="Author Gender" required>
+                            <option value="">Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="authorNationalityTB">Author Nationality<span class="redStar">*</span></label></td>
+                    <td><input type="text" id="authorNationalityTB" name="authorNationality" required></td>
+                </tr>
+                <tr>
+                    <td><label for="authordateOfBirthTB">Author Date Of Birth<span class="redStar">*</span></label></td>
+                    <td><input type="date" id="authordateOfBirthTB" name="authordateOfBirth" required></td>
+                </tr>
+                <tr>
+                    <td><label for="publishDateTB">Publish Date<span class="redStar">*</span></label></td>
+                    <td><input type="date" id="publishDateTB" name="publish Date" required></td>
+                </tr>
+                <tr>
+                    <td><label for="descriptionTB">Description</label></td>
+                    <td><input type="text" id="descriptionTB" name="Description"></td>
+                </tr>
+                <tr>
+                    <td><label for="ImageReferenceTB">ImageReference</label></td>
+                    <td><input type="text" id="ImageReferenceTB" name="ImageReference"></td>
+                </tr>
+                <tr>
+                    <td><label for="CategoriesTB">Categories</label></td>
+                    <td><input type="text" id="CategoriesTB" name="Categories"></td>
+                </tr>
+                <tr>
+                    <td><label for="languageTB">Language</label></td>
+                    <td><input type="text" id="languageTB" name="Language"></td>
+                </tr>
+                <tr>
+                    <td><label for="pageCountTB">Page Count<span class="redStar">*</span></label></td>
+                    <td><input type="number" id="pageCountTB" name="pageCount" required></td>
+                </tr>
+                <tr>
+                    <td><label for="priceTB">Price<span class="redStar">*</span></label></td>
+                    <td><input type="number" id="priceTB" name="Price" required></td>
+                </tr>
+                <tr>
+                    <td><label for="isEbookTB">IsEbook<span class="redStar">*</span></label></td>
+                    <td><input type="checkbox" id="isEbookTB" name="IsEbook"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;"><button id="submitBTN" type="submit">Insert</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+</body>
+</html>

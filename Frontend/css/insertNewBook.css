@@ -1,0 +1,103 @@
+﻿/* General Form Styles */
+form {
+    background-color: #f5fff5; /* Light green background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 128, 0, 0.1); /* Soft green shadow */
+    font-family: 'Arial', sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+    form h2 {
+        text-align: center;
+        color: #2e7d32; /* Dark green */
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    form label {
+        display: block;
+        color: #2e7d32; /* Dark green */
+        font-weight: bold;
+        margin-bottom: 8px;
+        font-size: 16px;
+    }
+
+    form input[type="text"],
+    form input[type="number"],
+    form input[type="email"],
+    form input[type="date"],
+    form input[type="password"],
+    form textarea,
+    form select {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #a5d6a7; /* Light green border */
+        border-radius: 5px;
+        box-sizing: border-box;
+        font-size: 16px;
+        background-color: #ffffff;
+        color: #2e7d32; /* Dark green text */
+    }
+
+    form input[type="checkbox"],
+    form input[type="radio"] {
+        margin-right: 8px;
+    }
+
+    form input[type="submit"],
+    form button {
+        background-color: #66bb6a; /* Medium green */
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 20px 0;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+        width: 100%;
+    }
+
+        form input[type="submit"]:hover,
+        form button:hover {
+            background-color: #2e7d32; /* Dark green on hover */
+        }
+
+        form input[type="submit"]:focus,
+        form input[type="text"]:focus,
+        form input[type="number"]:focus,
+        form input[type="email"]:focus,
+        form input[type="date"]:focus,
+        form input[type="password"]:focus,
+        form textarea:focus,
+        form select:focus {
+            border-color: #66bb6a; /* Medium green border on focus */
+            outline: none;
+            box-shadow: 0 0 8px rgba(102, 187, 106, 0.3); /* Soft green glow */
+        }
+
+    form .error {
+        color: #d32f2f; /* Red for errors */
+        font-size: 14px;
+        margin-top: -10px;
+        margin-bottom: 10px;
+    }
+#descriptionTB {
+    width: 100%; /* Full width of the table cell */
+    height: 100px; /* Set a larger height */
+    padding: 10px; /* Add some padding for better readability */
+    font-size: 16px; /* Increase font size for better visibility */
+    border-radius: 5px; /* Add some border radius for a smoother look */
+    border: 1px solid #a5d6a7; /* Light green border */
+    box-sizing: border-box; /* Ensure padding is included in width/height */
+    resize: vertical; /* Allow users to resize the height of the field */
+}
+.redStar{
+    color:red;
+}

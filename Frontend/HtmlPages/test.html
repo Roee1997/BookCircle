@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Form</title>
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="../css/design-system.css">
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+</head>
+<body class="ds">
+    <form id="testForm">
+        <input type="text" id="testInput" placeholder="Test Input">
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        $(document).ready(function () {
+            $('#testForm').on('submit', function (event) {
+                event.preventDefault();
+                console.log("Form submission prevented.");
+            });
+        });
+    </script>
+</body>
+</html>

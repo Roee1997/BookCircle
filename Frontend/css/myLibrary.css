@@ -1,0 +1,19 @@
+﻿/* Styling for the myLibrary page */
+#header {
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#libraryContainer {
+    margin-top: 20px;
+}
+
+.btn-primary.active {
+    background-color: red !important;
+    border-color: red !important;
+    color: black !important;
+}

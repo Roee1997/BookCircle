@@ -1,0 +1,20 @@
+﻿.login-container {
+    max-width: 400px;
+    margin: auto;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.register-container {
+    max-width: 400px;
+    margin: auto;
+}
+
+.redStar {
+    color: red;
+}
+

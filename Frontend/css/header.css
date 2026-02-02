@@ -1,0 +1,127 @@
+﻿/* Darker background for the header */
+#header {
+    background-color: #343a40; /* Dark gray background */
+    padding: 10px; /* Add some padding to the header */
+
+    /* Flexbox for vertical alignment */
+    display: flex;
+    align-items: center; /* Vertically center logo and buttons */
+    justify-content: center; /* CENTER all content */
+    position: relative; /* For absolute positioning of logo */
+}
+
+/* Position logo on the left using absolute positioning */
+#header .header-left,
+#header .navbar-brand,
+#header > img {
+    position: absolute;
+    left: 10px;
+}
+
+    /* Style the navigation list */
+    #header ul {
+        display: flex;
+        justify-content: center; /* CENTER buttons */
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+        /* Style each list item */
+        #header ul li {
+            margin-left: 10px; /* Space between buttons */
+        }
+
+    /* Style for the buttons */
+    #header button {
+        color: #ffffff; /* White text color */
+        background-color: #495057; /* Medium gray button background */
+        border: 1px solid #6c757d; /* Border to give definition */
+        padding: 8px 16px; /* Add padding inside buttons */
+        border-radius: 5px; /* Rounded corners for buttons */
+        font-size: 16px; /* Font size for buttons */
+        transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for hover effect */
+    }
+
+        /* Hover effect for the buttons */
+        #header button:hover {
+            background-color: #6c757d; /* Lighter gray on hover */
+            color: #ffffff; /* Ensure the text remains white */
+        }
+
+/* Navbar toggle (hamburger) styling */
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.1); /* Light border for the toggle button */
+}
+
+/* Navbar toggler icon color */
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255, 255, 255, 0.5%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensures the header is above other content */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+}
+
+/* Center Bootstrap navbar navigation */
+#header .navbar-collapse {
+    justify-content: center;
+}
+
+#header .navbar-nav {
+    margin: 0 auto; /* Center the nav list */
+}
+
+/* ============================================
+   ACTIVE NAVIGATION BUTTON STYLING
+   ============================================ */
+
+/* Active navigation button - green highlight */
+.navbar-nav button.nav-active,
+.header-right button.nav-active,
+#header ul button.nav-active {
+    background-color: var(--ds-green-500, #10b981) !important;
+    color: var(--ds-text-inverse, #ffffff) !important;
+    border-radius: var(--ds-radius-md, 6px);
+    position: relative;
+}
+
+/* Active button link text also white */
+.navbar-nav button.nav-active a,
+.header-right button.nav-active a,
+#header ul button.nav-active a {
+    color: var(--ds-text-inverse, #ffffff) !important;
+    text-decoration: none;
+}
+
+/* Subtle bottom indicator bar */
+.navbar-nav button.nav-active::after,
+#header ul button.nav-active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 3px;
+    background-color: var(--ds-green-600, #059669);
+    border-radius: 2px;
+}
+
+/* Hover state for active button - slightly darker */
+.navbar-nav button.nav-active:hover,
+.header-right button.nav-active:hover,
+#header ul button.nav-active:hover {
+    background-color: var(--ds-green-600, #059669) !important;
+}
+
+/* Mobile responsiveness - ensure active state visible */
+@media (max-width: 768px) {
+    .navbar-nav button.nav-active::after,
+    #header ul button.nav-active::after {
+        width: 90%;
+        height: 2px;
+    }
+}

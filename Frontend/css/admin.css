@@ -1,0 +1,617 @@
+﻿/* Flexbox container for books and users sections */
+.info-container {
+    display: flex;
+    justify-content: space-between; /* Space between the two sections */
+    align-items: stretch; /* Ensure both sections have the same height */
+    margin-bottom: var(--ds-space-6, 24px); /* Space below the container */
+}
+
+#booksInLibraryContainer {
+    width: 60%;
+    background-color: var(--ds-surface, #ffffff);
+    padding: var(--ds-space-6, 24px);
+    border-radius: var(--ds-radius-lg, 8px);
+    box-shadow: var(--ds-shadow-lg, 0 4px 6px -1px rgba(0, 0, 0, 0.08));
+    border: 1px solid var(--ds-neutral-200, #e5e5e5);
+}
+
+#bookInLibraryHeader {
+    font-size: var(--ds-text-2xl, 1.5rem);
+    margin-bottom: var(--ds-space-3, 12px);
+    color: var(--ds-text-primary, #171717);
+    font-weight: var(--ds-font-semibold, 600);
+    text-align: left;
+}
+
+#numberOfBooksInPrivateLibrary {
+    text-align: left;
+    width: 100%;
+}
+
+#authorAppearanceCount {
+    text-align: left;
+    width: 100%;
+}
+
+/* ============================================
+   SECONDARY TABLES STYLING
+   ============================================ */
+
+#numberOfBooksInPrivateLibrary table,
+#authorAppearanceCount table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    background-color: var(--ds-surface, #ffffff);
+    box-shadow: var(--ds-shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+    border-radius: var(--ds-radius-lg, 8px);
+    overflow: hidden;
+}
+
+#numberOfBooksInPrivateLibrary thead,
+#authorAppearanceCount thead {
+    background: linear-gradient(to bottom, var(--ds-neutral-100, #f5f5f5), var(--ds-neutral-50, #fafafa));
+    border-bottom: 2px solid var(--ds-neutral-300, #d4d4d4);
+}
+
+#numberOfBooksInPrivateLibrary th,
+#authorAppearanceCount th {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-weight: var(--ds-font-semibold, 600);
+    color: var(--ds-text-primary, #171717);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#numberOfBooksInPrivateLibrary td,
+#authorAppearanceCount td {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    font-size: var(--ds-text-sm, 0.875rem);
+    color: var(--ds-text-secondary, #525252);
+    vertical-align: middle;
+    border-bottom: 1px solid var(--ds-neutral-200, #e5e5e5);
+}
+
+#numberOfBooksInPrivateLibrary tbody tr:nth-child(even),
+#authorAppearanceCount tbody tr:nth-child(even) {
+    background-color: var(--ds-neutral-50, #fafafa);
+}
+
+#numberOfBooksInPrivateLibrary tbody tr:hover,
+#authorAppearanceCount tbody tr:hover {
+    background-color: var(--ds-green-50, #f0fdf4);
+    transition: all 0.2s ease;
+}
+
+/* Users Container */
+#usersContainer {
+    width: 35%;
+    background-color: var(--ds-surface, #ffffff);
+    padding: var(--ds-space-6, 24px);
+    border-radius: var(--ds-radius-lg, 8px);
+    box-shadow: var(--ds-shadow-lg, 0 4px 6px -1px rgba(0, 0, 0, 0.08));
+    border: 1px solid var(--ds-neutral-200, #e5e5e5);
+}
+
+#usersContainer h3 {
+    margin-bottom: var(--ds-space-4, 16px);
+    color: var(--ds-text-primary, #171717);
+    font-weight: var(--ds-font-semibold, 600);
+    font-size: var(--ds-text-2xl, 1.5rem);
+}
+
+#usersContainer table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--ds-surface, #ffffff);
+    box-shadow: var(--ds-shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+    border-radius: var(--ds-radius-lg, 8px);
+    overflow: hidden;
+}
+
+#usersContainer thead {
+    background: linear-gradient(to bottom, var(--ds-neutral-100, #f5f5f5), var(--ds-neutral-50, #fafafa));
+    border-bottom: 2px solid var(--ds-neutral-300, #d4d4d4);
+}
+
+#usersContainer th {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-weight: var(--ds-font-semibold, 600);
+    color: var(--ds-text-primary, #171717);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#usersContainer tbody tr:nth-child(even) {
+    background-color: var(--ds-neutral-50, #fafafa);
+}
+
+#usersContainer tbody tr:hover {
+    background-color: var(--ds-green-50, #f0fdf4);
+    transition: all 0.2s ease;
+}
+
+#usersContainer td {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    font-size: var(--ds-text-sm, 0.875rem);
+    color: var(--ds-text-secondary, #525252);
+    vertical-align: middle;
+    border-bottom: 1px solid var(--ds-neutral-200, #e5e5e5);
+}
+
+/* ============================================
+   MODERN DATATABLE STYLING
+   ============================================ */
+
+/* DataTable Container */
+.dataTableBooks {
+    margin: 20px auto;
+    width: 100%;
+    max-width: 100%;
+    background-color: var(--ds-surface, #ffffff);
+    padding: var(--ds-space-6, 24px);
+    border-radius: var(--ds-radius-lg, 8px);
+    box-shadow: var(--ds-shadow-lg, 0 4px 6px -1px rgba(0, 0, 0, 0.08));
+    border: 1px solid var(--ds-neutral-200, #e5e5e5);
+    margin-bottom: var(--ds-space-6, 24px);
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+
+#booksDataTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: var(--ds-surface, #ffffff);
+}
+
+/* Modern table header - subtle gradient instead of green */
+#booksDataTable thead {
+    background: linear-gradient(to bottom, var(--ds-neutral-100, #f5f5f5), var(--ds-neutral-50, #fafafa));
+    border-bottom: 2px solid var(--ds-neutral-300, #d4d4d4);
+}
+
+#booksDataTable thead th {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-weight: var(--ds-font-semibold, 600);
+    color: var(--ds-text-primary, #171717);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Subtle row styling */
+#booksDataTable tbody tr {
+    border-bottom: 1px solid var(--ds-neutral-200, #e5e5e5);
+    transition: all 0.2s ease;
+}
+
+#booksDataTable tbody tr:nth-child(even) {
+    background-color: var(--ds-neutral-50, #fafafa);
+}
+
+#booksDataTable tbody tr:hover {
+    background-color: var(--ds-green-50, #f0fdf4);
+    transform: scale(1.01);
+    box-shadow: var(--ds-shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+}
+
+#booksDataTable tbody td {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    font-size: var(--ds-text-sm, 0.875rem);
+    color: var(--ds-text-secondary, #525252);
+    vertical-align: middle;
+}
+
+#booksDataTable td:first-child {
+    font-weight: var(--ds-font-medium, 500);
+    color: var(--ds-text-primary, #171717);
+}
+
+/* Title column (2nd column) - constrain width and enable horizontal scrolling */
+#booksDataTable tbody td:nth-child(2),
+#booksDataTable thead th:nth-child(2) {
+    max-width: 250px;
+    min-width: 150px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Authors column (4th column) - constrain width and enable horizontal scrolling */
+#booksDataTable tbody td:nth-child(4),
+#booksDataTable thead th:nth-child(4) {
+    max-width: 200px;
+    min-width: 120px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Scrollbar styling for Title and Authors columns */
+#booksDataTable tbody td:nth-child(2)::-webkit-scrollbar,
+#booksDataTable tbody td:nth-child(4)::-webkit-scrollbar {
+    height: 4px;
+}
+
+#booksDataTable tbody td:nth-child(2)::-webkit-scrollbar-thumb,
+#booksDataTable tbody td:nth-child(4)::-webkit-scrollbar-thumb {
+    background-color: var(--ds-neutral-300, #d4d4d4);
+    border-radius: 2px;
+}
+
+#booksDataTable tbody td:nth-child(2)::-webkit-scrollbar-track,
+#booksDataTable tbody td:nth-child(4)::-webkit-scrollbar-track {
+    background-color: var(--ds-neutral-100, #f5f5f5);
+}
+
+/* Modern action buttons */
+#booksDataTable .Edit-book,
+#booksDataTable .save-book-btn {
+    padding: var(--ds-space-2, 8px) var(--ds-space-4, 16px);
+    color: var(--ds-text-inverse, #ffffff);
+    background-color: var(--ds-green-500, #10b981);
+    border: none;
+    border-radius: var(--ds-radius-md, 6px);
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-weight: var(--ds-font-medium, 500);
+    font-family: var(--ds-font-sans);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: var(--ds-shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+}
+
+#booksDataTable .Edit-book:hover,
+#booksDataTable .save-book-btn:hover {
+    background-color: var(--ds-green-600, #059669);
+    transform: translateY(-2px);
+    box-shadow: var(--ds-shadow-md, 0 2px 4px -1px rgba(0, 0, 0, 0.06));
+}
+
+#booksDataTable .Edit-book:active,
+#booksDataTable .save-book-btn:active {
+    background-color: var(--ds-green-700, #047857);
+    transform: translateY(0);
+}
+
+#booksDataTable .cancel-book-btn {
+    padding: var(--ds-space-2, 8px) var(--ds-space-4, 16px);
+    color: var(--ds-text-primary, #171717);
+    background-color: var(--ds-neutral-100, #f5f5f5);
+    border: 1px solid var(--ds-neutral-300, #d4d4d4);
+    border-radius: var(--ds-radius-md, 6px);
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-weight: var(--ds-font-medium, 500);
+    font-family: var(--ds-font-sans);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#booksDataTable .cancel-book-btn:hover {
+    background-color: var(--ds-neutral-200, #e5e5e5);
+    border-color: var(--ds-neutral-400, #a3a3a3);
+}
+
+/* General admin button styling */
+.adminBTN {
+    padding: var(--ds-space-2, 8px) var(--ds-space-5, 20px);
+    color: var(--ds-text-inverse, #ffffff);
+    background-color: var(--ds-green-500, #10b981);
+    border: none;
+    border-radius: var(--ds-radius-md, 6px);
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-weight: var(--ds-font-medium, 500);
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.2s ease;
+}
+
+.adminBTN:hover {
+    background-color: var(--ds-green-600, #059669);
+    transform: translateY(-1px);
+    box-shadow: var(--ds-shadow-md, 0 2px 4px -1px rgba(0, 0, 0, 0.06));
+}
+
+/* Modern form inputs */
+#booksDataTable input[type="text"],
+#booksDataTable input[type="number"] {
+    width: 100%;
+    padding: var(--ds-space-2, 8px) var(--ds-space-3, 12px);
+    border: 1px solid var(--ds-neutral-300, #d4d4d4);
+    border-radius: var(--ds-radius-sm, 4px);
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-family: var(--ds-font-sans);
+    color: var(--ds-text-primary, #171717);
+    background-color: var(--ds-surface, #ffffff);
+    transition: all 0.15s ease;
+}
+
+#booksDataTable input[type="text"]:focus,
+#booksDataTable input[type="number"]:focus {
+    outline: none;
+    border-color: var(--ds-green-500, #10b981);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+#booksDataTable input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--ds-green-500, #10b981);
+}
+
+/* ============================================
+   DATATABLE PAGINATION & CONTROLS
+   ============================================ */
+
+/* DataTable pagination buttons */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: var(--ds-space-2, 8px) var(--ds-space-3, 12px);
+    margin: 0 var(--ds-space-1, 4px);
+    border: 1px solid var(--ds-neutral-300, #d4d4d4);
+    border-radius: var(--ds-radius-md, 6px);
+    color: var(--ds-text-secondary, #525252);
+    background-color: var(--ds-surface, #ffffff);
+    font-size: var(--ds-text-sm, 0.875rem);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background-color: var(--ds-neutral-50, #fafafa);
+    border-color: var(--ds-neutral-400, #a3a3a3);
+    color: var(--ds-text-primary, #171717);
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background-color: var(--ds-green-500, #10b981);
+    border-color: var(--ds-green-600, #059669);
+    color: var(--ds-text-inverse, #ffffff);
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Search box styling */
+.dataTables_wrapper .dataTables_filter input {
+    padding: var(--ds-space-2, 8px) var(--ds-space-3, 12px);
+    border: 1px solid var(--ds-neutral-300, #d4d4d4);
+    border-radius: var(--ds-radius-md, 6px);
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-family: var(--ds-font-sans);
+    margin-left: var(--ds-space-2, 8px);
+    transition: all 0.15s ease;
+}
+
+.dataTables_wrapper .dataTables_filter input:focus {
+    outline: none;
+    border-color: var(--ds-green-500, #10b981);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+/* Info text styling */
+.dataTables_wrapper .dataTables_info {
+    color: var(--ds-text-secondary, #525252);
+    font-size: var(--ds-text-sm, 0.875rem);
+    padding: var(--ds-space-2, 8px) 0;
+}
+
+/* Length selector styling */
+.dataTables_wrapper .dataTables_length select {
+    padding: var(--ds-space-2, 8px);
+    border: 1px solid var(--ds-neutral-300, #d4d4d4);
+    border-radius: var(--ds-radius-sm, 4px);
+    font-size: var(--ds-text-sm, 0.875rem);
+    margin: 0 var(--ds-space-2, 8px);
+}
+
+/* DataTable header and footer layout */
+.datatable-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--ds-space-4, 16px);
+    padding: var(--ds-space-3, 12px);
+    background-color: var(--ds-neutral-50, #fafafa);
+    border-radius: var(--ds-radius-md, 6px);
+}
+
+.datatable-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--ds-space-4, 16px);
+    padding: var(--ds-space-3, 12px);
+}
+
+/* DataTable row animation */
+@keyframes fadeInRow {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.datatable-row-animate {
+    animation: fadeInRow 0.3s ease;
+}
+
+/* Legacy pagination (for backwards compatibility) */
+#numbers {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+#numbers li {
+    display: inline-block;
+    margin: 0 var(--ds-space-1, 4px);
+}
+
+#numbers li a {
+    text-decoration: none;
+    color: var(--ds-text-secondary, #525252);
+    padding: var(--ds-space-2, 8px) var(--ds-space-3, 12px);
+    border: 1px solid var(--ds-neutral-300, #d4d4d4);
+    border-radius: var(--ds-radius-md, 6px);
+    transition: all 0.2s ease;
+}
+
+#numbers li a:hover {
+    background-color: var(--ds-green-500, #10b981);
+    border-color: var(--ds-green-600, #059669);
+    color: var(--ds-text-inverse, #ffffff);
+}
+
+/* Modern styling already defined above (lines 42-89) - removed duplicate */
+
+/* Modern usersContainer styling already defined above (lines 91-145) - removed duplicate */
+
+/* Modern booksInLibraryContainer and info-container styling already defined above (lines 2-36) - removed duplicate */
+
+/* Modern #booksTable styling with design system tokens */
+#booksTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--ds-surface, #ffffff);
+    box-shadow: var(--ds-shadow-lg, 0 4px 6px -1px rgba(0, 0, 0, 0.08));
+    border-radius: var(--ds-radius-lg, 8px);
+    margin: var(--ds-space-5, 20px) 0;
+    overflow: hidden;
+}
+
+#booksTable thead {
+    background: linear-gradient(to bottom, var(--ds-neutral-100, #f5f5f5), var(--ds-neutral-50, #fafafa));
+    border-bottom: 2px solid var(--ds-neutral-300, #d4d4d4);
+}
+
+#booksTable thead th {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    font-weight: var(--ds-font-semibold, 600);
+    font-size: var(--ds-text-sm, 0.875rem);
+    color: var(--ds-text-primary, #171717);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#booksTable tbody {
+    background-color: var(--ds-surface, #ffffff);
+}
+
+#booksTable tbody tr:nth-child(even) {
+    background-color: var(--ds-neutral-50, #fafafa);
+}
+
+#booksTable tbody tr:hover {
+    background-color: var(--ds-green-50, #f0fdf4);
+    transition: all 0.2s ease;
+}
+
+#booksTable td {
+    padding: var(--ds-space-3, 12px) var(--ds-space-4, 16px);
+    text-align: left;
+    vertical-align: middle;
+    font-size: var(--ds-text-sm, 0.875rem);
+    color: var(--ds-text-secondary, #525252);
+    border-bottom: 1px solid var(--ds-neutral-200, #e5e5e5);
+}
+
+/* Modern button styling with design system tokens */
+button {
+    padding: var(--ds-space-2, 8px) var(--ds-space-5, 20px);
+    color: var(--ds-text-inverse, #ffffff);
+    background-color: var(--ds-green-500, #10b981);
+    border: none;
+    border-radius: var(--ds-radius-md, 6px);
+    font-size: var(--ds-text-sm, 0.875rem);
+    font-weight: var(--ds-font-medium, 500);
+    font-family: var(--ds-font-sans);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--ds-green-600, #059669);
+    transform: translateY(-1px);
+    box-shadow: var(--ds-shadow-md, 0 2px 4px -1px rgba(0, 0, 0, 0.06));
+}
+
+/* Link styling */
+a {
+    text-decoration: none;
+}
+
+    a button {
+        margin-top: 20px;
+    }
+
+p {
+    text-align: center;
+    font-size: 20px;
+}
+
+#numberOfBooksInPrivateLibrary h3 {
+    margin: var(--ds-space-4, 16px) 0;
+    color: var(--ds-text-primary, #171717);
+    font-size: var(--ds-text-2xl, 1.5rem);
+    font-weight: var(--ds-font-semibold, 600);
+    text-align: left;
+}
+
+#usersContainer, #numberOfBooksInPrivateLibrary, #authorAppearanceCount {
+    width: 100%;
+    box-sizing: border-box; /* כדי שה-padding לא יוסיף לרוחב הכללי */
+    margin: 0 auto; /* ליישור במרכז אם יש תוכן פנימי */
+}
+/* Container settings */
+.container {
+    width: 80%; /* Set container to 80% width of the page */
+    margin: 0 auto; /* Center align the container */
+}
+
+/* Modern Author Appearance Count Container */
+#authorAppearanceCountContainer {
+    width: 100%;
+    background-color: var(--ds-surface, #ffffff);
+    padding: var(--ds-space-6, 24px);
+    border-radius: var(--ds-radius-lg, 8px);
+    box-shadow: var(--ds-shadow-lg, 0 4px 6px -1px rgba(0, 0, 0, 0.08));
+    border: 1px solid var(--ds-neutral-200, #e5e5e5);
+    margin-bottom: var(--ds-space-6, 24px);
+}
+
+#authorAppearanceHeader {
+    font-size: var(--ds-text-2xl, 1.5rem);
+    margin-bottom: var(--ds-space-4, 16px);
+    color: var(--ds-text-primary, #171717);
+    font-weight: var(--ds-font-semibold, 600);
+    text-align: left;
+}
+
+/* authorAppearanceCount table styling already defined above (lines 32-89) - kept for specificity */
+#authorAppearanceCount table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--ds-surface, #ffffff);
+    box-shadow: var(--ds-shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+    border-radius: var(--ds-radius-lg, 8px);
+    overflow: hidden;
+    margin: 0;
+}

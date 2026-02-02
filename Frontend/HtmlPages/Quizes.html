@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Quiz</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/Quizes.css">
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="../css/design-system.css">
+    <script src="../Scripts/ajaxCalls.js"></script>
+    <script src="../Scripts/header.js"></script>
+    <script src="../Scripts/Quizes.js"></script> <!-- Ensure this file exists and is named correctly -->
+    <!-- Include SweetAlert2 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <!-- Include SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="ds">
+    <div class="container ds-container">
+        <header id="header" class="mt-4">
+            <nav class="navbar navbar-expand-lg">
+                <img src="../images/bookIcon.png" alt="Logo Icon" style="width: 40px; height: 40px;">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li><button class="btn btn-link"><a href="homePage.html" style="color: inherit; text-decoration: none;">Home</a></button></li>
+                        <li><button id="myLibraryBTN" class="btn btn-link"><a href="myLibrary.html" style="color: inherit; text-decoration: none;">My Library</a></button></li>
+                        <li><button class="btn btn-link"><a href="authors.html" style="color: inherit; text-decoration: none;">Authors</a></button></li>
+                        <li><button id="loginBTN" class="btn btn-link">Login</button></li>
+                        <li><button id="registerBTN" class="btn btn-link">Register</button></li>
+                        <li><button id="quizBTN" class="btn btn-link"><a href="Quizes.html" style="color: inherit; text-decoration: none;">Quiz</a></button></li>
+                        <li><button id="logOutBTN" class="btn btn-link" style="display:none;">Logout</button></li>
+                        <li><button id="adminBTN" class="btn btn-link">Admin Page</button></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <main class="mt-4">
+            <h1>Book Quiz</h1>
+            <div id="quizContainer" class="mt-4">
+                <!-- שאלות החידון יוצגו כאן -->
+            </div>
+
+            <div id="quizControls" class="mt-3">
+                <button id="prevQuestion" class="btn btn-secondary">Previous</button>
+                <button id="nextQuestion" class="btn btn-primary">Next</button>
+            </div>
+
+            <button id="submitQuiz" class="btn btn-primary mt-3">Submit Quiz</button>
+            <button id="startNewQuiz" class="btn btn-warning mt-3">Start New Quiz</button>
+
+            <div id="quizResults" class="mt-3"></div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../Scripts/header.js"></script>
+</body>
+</html>

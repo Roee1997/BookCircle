@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/booksCards.css">
+    <link rel="stylesheet" href="../css/HomePage.css">
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="../css/design-system.css">
+    <!-- Font Awesome for star icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="../Scripts/ajaxCalls.js"></script>
+    <script src="../Scripts/HomePage.js"></script>
+    <script src="../Scripts/header.js"></script>
+    <!-- Include SweetAlert2 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <!-- Include SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body dir="ltr" class="ds">
+    <div class="container ds-container">
+        <div id="header" class="mt-4">
+            <nav class="navbar navbar-expand-lg ">
+                <img src="../images/bookIcon.png" alt="Logo Icon" style="width: 40px; height: 40px;">
+                <!-- Navbar Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li><button class="btn btn-link"><a href="homePage.html" style="color: inherit; text-decoration: none;">Home</a></button></li>
+                        <li><button id="myLibraryBTN" class="btn btn-link"><a href="myLibrary.html" style="color: inherit; text-decoration: none;">My Library</a></button></li>
+                        <li><button class="btn btn-link"><a href="authors.html" style="color: inherit; text-decoration: none;">Authors</a></button></li>
+                        <li><button id="quizBTN" class="btn btn-link"><a href="Quizes.html" style="color: inherit; text-decoration: none;">Quiz</a></button></li>
+                        <li><button id="loginBTN" class="btn btn-link">Login</button></li>
+                        <li><button id="registerBTN" class="btn btn-link">Register</button></li>
+                        <li><button id="logOutBTN" class="btn btn-link" style="display:none;">Logout</button></li>
+                        <li><button id="adminBTN" class="btn btn-link">Admin Page</button></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <!-- New Section for Top Rated Books -->
+        <div class="backgroundIMG row mt-4 ds-section">
+            <h1>Wellcome To Our Book Store</h1>
+            <img src="../images/books.png" alt="library" class="img-fluid" />
+        </div>
+        <div class="top-rated-books mt-4 ds-section">
+            <h2>Top Highest Rated Books</h2>
+            <div class="row" id="topRatedBooksContainer">
+                <!-- Top rated books will be displayed here -->
+            </div>
+        </div>
+        <div class="row mt-4 ds-section">
+            <h2 class="searchForBooks">Search Books In Our Store</h2>
+            <div class="col-lg-3 col-md-6 mb-3">
+                <input list="titles" id="titleInput" class="form-control ds-input" placeholder="Search by Book Title">
+                <datalist id="titles"></datalist>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3">
+                <input list="authors" id="authorInput" class="form-control ds-input" placeholder="Search by Author">
+                <datalist id="authors"></datalist>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3">
+                <input list="descriptions" id="descriptionInput" class="form-control ds-input" placeholder="Search by Description">
+                <datalist id="descriptions"></datalist>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3">
+                <button id="resetButton" class="btn btn-secondary ds-btn ds-btn-secondary w-100">Reset</button>
+            </div>
+        </div>
+
+        <div class="row" id="booksContainer">
+            <!-- Books will be displayed here -->
+        </div>
+    </div>
+</body>
+</html>
